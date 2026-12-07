@@ -6,3 +6,7 @@ dist/
 !dist/*.mcpb
 .env
 data/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
